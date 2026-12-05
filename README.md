@@ -377,7 +377,8 @@ Setelah program di-upload ke ESP32, lakukan langkah berikut:
 
    Hubungkan ESP32 ke komputer menggunakan kabel USB dan upload program melalui Arduino IDE.
 
-   <img width="655" height="526" alt="image" src="https://github.com/user-attachments/assets/800efb17-deee-4a41-947f-1697c48b77a0" />
+   <img width="683" height="384" alt="image" src="https://github.com/user-attachments/assets/b74e9007-1a1e-499c-ad87-aace47e98600" />
+
 
 3. **Hubungkan HP atau laptop ke WiFi ESP32**
 
