@@ -1,6 +1,7 @@
 Berikut program **ESP32 + DHT22 + OLED 0.96 inci + Access Point Web Server**. Program ini memungkinkan ESP32 membuat jaringan WiFi sendiri (Access Point), sehingga HP atau laptop dapat terhubung langsung untuk memantau suhu dan kelembaban melalui browser tanpa router atau koneksi internet.
 
 ## **1. Komponen dan konfigurasi pin**
+<img width="562" height="433" alt="image" src="https://github.com/user-attachments/assets/652d762a-31ce-45a2-aa0c-716e61a09a46" />
 
 | Komponen  | Pin Komponen | Pin ESP32 |
 | --------- | ------------ | --------- |
@@ -12,9 +13,8 @@ Berikut program **ESP32 + DHT22 + OLED 0.96 inci + Access Point Web Server**. Pr
 | OLED 0.96 | SDA          | GPIO 21   |
 | OLED 0.96 | SCL          | GPIO 22   |
 
-[สอน Wokwi บทที่ 5 ESP32 อ่านค่าเซนเซอร์ DHT22 แสดงผลจอ OLED 0.96" | by Narin Damnuy (KruRin) | Medium](https://images.openai.com/static-rsc-4/dNajJOf5_NMMaMZPnEFkoVmsJN8vYSmqjccmlqMhP4kGlJM1DIeT_NMureDNHpxRlspGYd5DEMTQsupewST3xtNmNiLB9tmZGz7nvWU4trZFDn_3ckHaBhro3SGtryo2EvcXZ1QutavSYp6TAHlXFM3v2kSbmNVQVBm9NhTyc-w?purpose=inline)
+<img width="655" height="526" alt="image" src="https://github.com/user-attachments/assets/0aa6d000-05d4-4ecc-885b-38a1eb876dbc" />
 
-[medium.com](https://medium.com/%40KruRin/%E0%B8%AA%E0%B8%AD%E0%B8%99-wokwi-%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88-5-esp32-%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C-dht22-%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%88%E0%B8%AD-oled-0-96-4c6540830e05?utm_source=chatgpt.com)
 
 ## **2. Library yang digunakan**
 
@@ -376,19 +376,28 @@ Setelah program di-upload ke ESP32, lakukan langkah berikut:
 1. **Upload program ke ESP32**
 
    Hubungkan ESP32 ke komputer menggunakan kabel USB dan upload program melalui Arduino IDE.
-2. **Hubungkan HP atau laptop ke WiFi ESP32**
+
+   <img width="655" height="526" alt="image" src="https://github.com/user-attachments/assets/800efb17-deee-4a41-947f-1697c48b77a0" />
+
+3. **Hubungkan HP atau laptop ke WiFi ESP32**
 
    **ESP32_MONITORING**
 
    Password WiFi
 
    `12345678`
-3. **Buka browser**
 
+   <img width="361" height="800" alt="image" src="https://github.com/user-attachments/assets/57e98375-6103-4c06-bf0e-a91786336066" />
+
+5. **Buka browser**
+    
    Masukkan alamat IP berikut:
    # **192.168.4.1**
    &#x20;Salin
-4. **Monitoring suhu dan kelembaban**
+
+   <img width="361" height="800" alt="image" src="https://github.com/user-attachments/assets/9618c1c4-1c90-42cc-a7fc-b2f4546ee0c6" />
+
+7. **Monitoring suhu dan kelembaban**
 
    Browser akan menampilkan data suhu dan kelembaban yang diperbarui otomatis setiap 2 detik.
 
